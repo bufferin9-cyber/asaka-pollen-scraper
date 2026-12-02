@@ -2,19 +2,19 @@
   "available": true,
   "location": "杉並",
   "season": "herbaceous",
-  "period": "11/16～11/22",
+  "period": "11/23～11/29",
   "values": {
-    "スギ": 3.1,
+    "スギ": 4.0,
     "ヒノキ": 0.0,
     "イネ科": 0.0,
     "ブタクサ属": 0.0,
     "ヨモギ属": 0.0,
     "カナムグラ": 0.0
   },
-  "total": 3.1,
+  "total": 4.0,
   "unit": "個/cm²(観測期間合計、週1回更新)",
   "level": null,
-  "updatedAt": "2026-12-02T11:33:13.808925+09:00",
+  "updatedAt": "2026-12-03T02:26:55.189072+09:00",
   "source": "東京都保健医療局 東京都アレルギー情報navi.",
   "sourceUrl": "https://www.hokeniryo1.metro.tokyo.lg.jp/allergy/pollen/"
 }
